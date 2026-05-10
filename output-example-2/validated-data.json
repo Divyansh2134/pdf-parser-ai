@@ -1,0 +1,600 @@
+[
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Mar-23",
+    "Area": "Blender III",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "19.5",
+        "Max.": "23.1"
+      },
+      "Relative humidity": {
+        "Min.": "15.6",
+        "Max.": "25.1"
+      },
+      "Differential pressure": {
+        "Min.": "2.0",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 19.5, Max: 23.1), Relative humidity (Min: 15.6, Max: 25.1), and Differential pressure (Min: 2.0, Max: 2.4) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Mar-23",
+    "Area": "Bulk Packing I",
+    "Reference documents": "Executed BPRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "20.1",
+        "Max.": "20.7"
+      },
+      "Relative humidity": {
+        "Min.": "50.4",
+        "Max.": "51.2"
+      },
+      "Differential pressure": {
+        "Min.": "2.2",
+        "Max.": "2.2"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 20.1, Max: 20.7), Relative humidity (Min: 50.4, Max: 51.2), and Differential pressure (Min: 2.2, Max: 2.2) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Mar-23",
+    "Area": "Coating VI",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "22.1",
+        "Max. ": "22.7"
+      },
+      "Relative humidity": {
+        "Min.": "53.2",
+        "Max.": "53.9"
+      },
+      "Differential pressure": {
+        "Min.": "3.2",
+        "Max.": "3.2"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 22.1, Max: 22.7), Relative humidity (Min: 53.2, Max: 53.9), and Differential pressure (Min: 3.2, Max: 3.2) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Mar-23",
+    "Area": "Compression IV",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "20.2",
+        "Max.": "22.7"
+      },
+      "Relative humidity": {
+        "Min.": "32.9",
+        "Max.": "38.9"
+      },
+      "Differential pressure": {
+        "Min.": "2.0",
+        "Max.": "2.2"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 20.2, Max: 22.7), Relative humidity (Min: 32.9, Max: 38.9), and Differential pressure (Min: 2.0, Max: 2.2) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Mar-23",
+    "Area": "Dispensing I",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.5",
+        "Max.": "22.2"
+      },
+      "Relative humidity": {
+        "Min.": "49.5",
+        "Max.": "52.3"
+      },
+      "Differential pressure": {
+        "Min.": "2.0",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.5, Max: 22.2), Relative humidity (Min: 49.5, Max: 52.3), and Differential pressure (Min: 2.0, Max: 2.4) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Mar-23",
+    "Area": "Dispensing II",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "18.1",
+        "Max.": "18.3"
+      },
+      "Relative humidity": {
+        "Min.": "39.7",
+        "Max.": "40.2"
+      },
+      "Differential pressure": {
+        "Min.": "2.6",
+        "Max.": "2.8"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 18.1, Max: 18.3), Relative humidity (Min: 39.7, Max: 40.2), and Differential pressure (Min: 2.6, Max: 2.8) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Mar-23",
+    "Area": "Granulation X",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.4",
+        "Max.": "21.4"
+      },
+      "Relative humidity": {
+        "Min.": "52.6",
+        "Max.": "52.6"
+      },
+      "Differential pressure": {
+        "Min.": "2.4",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.4, Max: 21.4), Relative humidity (Min: 52.6, Max: 52.6), and Differential pressure (Min: 2.4, Max: 2.4) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Mar-23",
+    "Area": "Tablet Inspection III",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.8",
+        "Max.": "22.2"
+      },
+      "Relative humidity": {
+        "Min.": "55.0",
+        "Max.": "57.0"
+      },
+      "Differential pressure": {
+        "Min.": "3.0",
+        "Max.": "3.0"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.8, Max: 22.2), Relative humidity (Min: 55.0, Max: 57.0), and Differential pressure (Min: 3.0, Max: 3.0) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "May-23",
+    "Area": "Blender II",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "19.1",
+        "Max.": "20.6"
+      },
+      "Relative humidity": {
+        "Min.": "34.2",
+        "Max.": "35.3"
+      },
+      "Differential pressure": {
+        "Min.": "2.4",
+        "Max.": "2.8"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 19.1, Max: 20.6), Relative humidity (Min: 34.2, Max: 35.3), and Differential pressure (Min: 2.4, Max: 2.8) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "May-23",
+    "Area": "Blender III",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "19.3",
+        "Max.": "22.6"
+      },
+      "Relative humidity": {
+        "Min.": "23.5",
+        "Max.": "32.8"
+      },
+      "Differential pressure": {
+        "Min.": "2.2",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 19.3, Max: 22.6), Relative humidity (Min: 23.5, Max: 32.8), and Differential pressure (Min: 2.2, Max: 2.4) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "May-23",
+    "Area": "Dispensing I",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.5",
+        "Max.": "22.4"
+      },
+      "Relative humidity": {
+        "Min.": "56.2",
+        "Max.": "58.8"
+      },
+      "Differential pressure": {
+        "Min.": "2.6",
+        "Max.": "2.6"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.5, Max: 22.4), Relative humidity (Min: 56.2, Max: 58.8), and Differential pressure (Min: 2.6, Max: 2.6) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "May-23",
+    "Area": "Dispensing II",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "20.1",
+        "Max.": "20.1"
+      },
+      "Relative humidity": {
+        "Min.": "31.4",
+        "Max.": "31.8"
+      },
+      "Differential pressure": {
+        "Min.": "2.2",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 20.1, Max: 20.1), Relative humidity (Min: 31.4, Max: 31.8), and Differential pressure (Min: 2.2, Max: 2.4) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "May-23",
+    "Area": "Granulation X",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "19.6",
+        "Max.": "21.3"
+      },
+      "Relative humidity": {
+        "Min.": "52.1",
+        "Max.": "55.8"
+      },
+      "Differential pressure": {
+        "Min.": "2.0",
+        "Max.": "2.6"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 19.6, Max: 21.3), Relative humidity (Min: 52.1, Max: 55.8), and Differential pressure (Min: 2.0, Max: 2.6) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Jun-23",
+    "Area": "Bottle Filling and Capping- II",
+    "Reference documents": "Executed BPRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "19.1",
+        "Max.": "20.4"
+      },
+      "Relative humidity": {
+        "Min.": "54.3",
+        "Max.": "57.8"
+      },
+      "Differential pressure": {
+        "Min.": "27",
+        "Max.": "34"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 19.1, Max: 20.4), Relative humidity (Min: 54.3, Max: 57.8), and Differential pressure (Min: 27, Max: 34) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Jun-23",
+    "Area": "Coating VI",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "22.4",
+        "Max.": "22.7"
+      },
+      "Relative humidity": {
+        "Min.": "45.1",
+        "Max.": "47.7"
+      },
+      "Differential pressure": {
+        "Min.": "2.8",
+        "Max.": "2.8"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 22.4, Max: 22.7), Relative humidity (Min: 45.1, Max: 47.7), and Differential pressure (Min: 2.8, Max: 2.8) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Jun-23",
+    "Area": "Compression IV",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "23.1",
+        "Max.": "23.4"
+      },
+      "Relative humidity": {
+        "Min.": "33.0",
+        "Max.": "34.6"
+      },
+      "Differential pressure": {
+        "Min.": "2.2",
+        "Max.": "2.2"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 23.1, Max: 23.4), Relative humidity (Min: 33.0, Max: 34.6), and Differential pressure (Min: 2.2, Max: 2.2) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Jun-23",
+    "Area": "Dispensing II",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "22.4",
+        "Max.": "23.7"
+      },
+      "Relative humidity": {
+        "Min.": "56.0",
+        "Max.": "57.4"
+      },
+      "Differential pressure": {
+        "Min.": "2.2",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 22.4, Max: 23.7), Relative humidity (Min: 56.0, Max: 57.4), and Differential pressure (Min: 2.2, Max: 2.4) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Jun-23",
+    "Area": "Tablet Inspection III",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.6",
+        "Max.": "22.3"
+      },
+      "Relative humidity": {
+        "Min.": "52.0",
+        "Max.": "54.0"
+      },
+      "Differential pressure": {
+        "Min.": "2.0",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.6, Max: 22.3), Relative humidity (Min: 52.0, Max: 54.0), and Differential pressure (Min: 2.0, Max: 2.4) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Oct-23",
+    "Area": "Blender II",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "20.4",
+        "Max.": "22.9"
+      },
+      "Relative humidity": {
+        "Min.": "30.2",
+        "Max.": "43.2"
+      },
+      "Differential pressure": {
+        "Min.": "1.8",
+        "Max.": "2.8"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 20.4, Max: 22.9), Relative humidity (Min: 30.2, Max: 43.2), and Differential pressure (Min: 1.8, Max: 2.8) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Oct-23",
+    "Area": "Dispensing I",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.4",
+        "Max.": "24.1"
+      },
+      "Relative humidity": {
+        "Min.": "54.1",
+        "Max.": "55.4"
+      },
+      "Differential pressure": {
+        "Min.": "2.6",
+        "Max.": "3.8"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.4, Max: 24.1), Relative humidity (Min: 54.1, Max: 55.4), and Differential pressure (Min: 2.6, Max: 3.8) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Oct-23",
+    "Area": "Granulation X",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.8",
+        "Max.": "22.7"
+      },
+      "Relative humidity": {
+        "Min.": "47.6",
+        "Max.": "48.4"
+      },
+      "Differential pressure": {
+        "Min.": "2.2",
+        "Max.": "3"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.8, Max: 22.7), Relative humidity (Min: 47.6, Max: 48.4), and Differential pressure (Min: 2.2, Max: 3) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Nov-23",
+    "Area": "Bulk Packing I",
+    "Reference documents": "Executed BPRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.3",
+        "Max.": "22.2"
+      },
+      "Relative humidity": {
+        "Min.": "38.4",
+        "Max.": "40.9"
+      },
+      "Differential pressure": {
+        "Min.": "2.0",
+        "Max.": "2.2"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.3, Max: 22.2), Relative humidity (Min: 38.4, Max: 40.9), and Differential pressure (Min: 2.0, Max: 2.2) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Nov-23",
+    "Area": "Coating VI",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "23.0",
+        "Max.": "23.2"
+      },
+      "Relative humidity": {
+        "Min.": "51.1",
+        "Max.": "53.4"
+      },
+      "Differential pressure": {
+        "Min.": "3.0",
+        "Max.": "3.2"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 23.0, Max: 23.2), Relative humidity (Min: 51.1, Max: 53.4), and Differential pressure (Min: 3.0, Max: 3.2) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Nov-23",
+    "Area": "Compression IV",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "21.5",
+        "Max.": "24.0"
+      },
+      "Relative humidity": {
+        "Min.": "31.6",
+        "Max.": "38.2"
+      },
+      "Differential pressure": {
+        "Min.": "1.8",
+        "Max.": "2.8"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 21.5, Max: 24.0), Relative humidity (Min: 31.6, Max: 38.2), and Differential pressure (Min: 1.8, Max: 2.8) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Nov-23",
+    "Area": "Dispensing II",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "20.1",
+        "Max.": "20.6"
+      },
+      "Relative humidity": {
+        "Min.": "48.0",
+        "Max.": "49.3"
+      },
+      "Differential pressure": {
+        "Min.": "2.2",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 20.1, Max: 20.6), Relative humidity (Min: 48.0, Max: 49.3), and Differential pressure (Min: 2.2, Max: 2.4) are within their respective specified limits."
+  },
+  {
+    "table_name": "6.1 Review of Temperature, Relative Humidity and Differential Pressure:",
+    "Month": "Nov-23",
+    "Area": "Tablet Inspection III",
+    "Reference documents": "Executed BMRs",
+    "OBSERVED VALUES": {
+      "Temperature": {
+        "Min.": "20.8",
+        "Max.": "22.4"
+      },
+      "Relative humidity": {
+        "Min.": "49.0",
+        "Max.": "52.0"
+      },
+      "Differential pressure": {
+        "Min.": "2.0",
+        "Max.": "2.4"
+      }
+    },
+    "compliance_range": "Temperature: NMT 25°C, Relative humidity: NMT 60% RH, Differential pressure: NLT 1.5 mm of Wc",
+    "validation_status": "PASS",
+    "reasoning": "All observed values for Temperature (Min: 20.8, Max: 22.4), Relative humidity (Min: 49.0, Max: 52.0), and Differential pressure (Min: 2.0, Max: 2.4) are within their respective specified limits."
+  }
+]

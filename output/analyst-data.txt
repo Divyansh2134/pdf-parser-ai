@@ -1,0 +1,68 @@
+# Environmental and Process Monitoring Analytical Report
+---
+
+## Parameter: Temperature
+
+### Summary Statistics
+| Statistic | Value |
+|-----------|-------|
+| Mean | 21.31 |
+| Median | 21.50 |
+| Mode | 20.10, 22.70 |
+| Standard Deviation | 1.40 |
+| Min Observed | 18.10 |
+| Max Observed | 24.10 |
+| Range | 6.00 |
+| Cpk | N/A (Specification limits not provided) |
+
+### Pharmacological / Process Insights
+• **Potential Deviation**: Overall minimum observed Temperature (18.1) is below the typical GMP lower limit of 20.0. This warrants investigation into specific events or areas to ensure product quality and safety.
+• Extremely low temperature excursions (as low as 18.1°C) observed. Maintaining temperatures within 20-25°C is crucial for process stability and optimal working conditions.
+• Environmental control for Temperature demonstrates good consistency, with observed values generally within expected operational ranges across all monitored areas and periods.
+
+---
+
+## Parameter: Relative humidity
+
+### Summary Statistics
+| Statistic | Value |
+|-----------|-------|
+| Mean | 44.50 |
+| Median | 49.20 |
+| Mode | No mode |
+| Standard Deviation | 11.51 |
+| Min Observed | 15.60 |
+| Max Observed | 58.80 |
+| Range | 43.20 |
+| Cpk | N/A (Specification limits not provided) |
+
+### Pharmacological / Process Insights
+• **Potential Deviation**: Overall minimum observed Relative humidity (15.6) is below the typical GMP lower limit of 30.0. This warrants investigation into specific events or areas to ensure product quality and safety.
+• Very low relative humidity (15.6%) was recorded, which could lead to increased static electricity issues, dust generation, or excessive drying of certain raw materials/products.
+• **High Overall Variability**: The overall standard deviation (11.51) is greater than 10% of the mean (44.50). This broad variability across all observations for Relative humidity suggests inconsistent environmental control or wide operational ranges for this parameter across different monitoring points or time periods.
+• **Localized Variability**: Significant intra-period variability for Relative humidity was observed in specific locations (e.g., Blender III (Mar-23) [Range: 9.5]; Blender III (May-23) [Range: 9.3]; Blender II (Oct-23) [Range: 13.0] and others). This suggests potential transient control issues or broader acceptable fluctuations within those specific zones or during particular shifts.
+• **Elevated Moisture Sensitivity Risk**: Combinations of high relative humidity and elevated temperatures were noted in areas such as Dispensing I (May-23) [RH: 58.8%, Temp: 22.4°C]; Tablet Inspection III (Mar-23) [RH: 57.0%, Temp: 22.2°C]; Dispensing I (Oct-23) [RH: 55.4%, Temp: 24.1°C]. This necessitates careful handling of moisture-sensitive raw materials or products and review of HVAC performance in these zones.
+
+---
+
+## Parameter: Differential pressure
+
+### Summary Statistics
+| Statistic | Value |
+|-----------|-------|
+| Mean | 4.74 |
+| Median | 2.40 |
+| Mode | 2.40 |
+| Standard Deviation | 7.41 |
+| Min Observed | 1.80 |
+| Max Observed | 34.00 |
+| Range | 32.20 |
+| Cpk | N/A (Specification limits not provided) |
+
+### Pharmacological / Process Insights
+• **Inadequate Containment Risk**: Multiple instances show differential pressure falling below the typical GMP minimum of 2.5 Pa (e.g., Blender III (Mar-23) at 2.0 Pa; Compression IV (Mar-23) at 2.0 Pa; Dispensing I (Mar-23) at 2.0 Pa and others). This indicates potential breaches in containment, requiring root cause analysis and corrective actions to prevent cross-contamination.
+• **Distinct Pressure Profile**: Areas such as Bottle Filling and Capping- II exhibit significantly higher differential pressures (overall max: 34.00 Pa). This robust positive pressure is highly beneficial for critical containment and implies specific cleanroom classifications or stringent process requirements for these zones.
+• **High Overall Variability**: The overall standard deviation (7.41) is greater than 10% of the mean (4.74). This broad variability across all observations for Differential pressure suggests inconsistent environmental control or wide operational ranges for this parameter across different monitoring points or time periods.
+• **Localized Variability**: Significant intra-period variability for Differential pressure was observed in specific locations (e.g., Bottle Filling and Capping- II (Jun-23) [Range: 7.0]; Blender II (Oct-23) [Range: 1.0]; Dispensing I (Oct-23) [Range: 1.2]). This suggests potential transient control issues or broader acceptable fluctuations within those specific zones or during particular shifts.
+
+---
